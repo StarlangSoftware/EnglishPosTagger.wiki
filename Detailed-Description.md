@@ -19,7 +19,8 @@ To tag a sentence, using a newly trained or loaded PosTagger model
 	Sentence posTag(Sentence sentence)
 	
 
-3 different PosTagger models are supported. The one that is used to tag the sentences with a random tag
+3 different PosTagger models are supported:
+The one that is used to tag the sentences with a random tag
 
 	DummyPosTagger
 	
